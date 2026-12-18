@@ -1,70 +1,80 @@
-# Getting Started with Create React App
+# Signal
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A crime mapping app for Nigeria.
 
-## Available Scripts
+Signal is a work-in-progress application for reporting and viewing crime incidents. This repository currently holds an early React frontend prototype.
 
-In the project directory, you can run:
+## Project Status: Work in Progress (Early Prototype)
 
-### `npm start`
+Signal is an early prototype. The running app is a React scaffold with a heading; mapping, reporting, and backend integration are still unfinished.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Currently implemented
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- A React frontend scaffold in `src/`, bootstrapped with Create React App
+- A `CrimeReportForm` component (`src/CrimeReportForm.js`) with fields for crime type, description, latitude, and longitude, plus a submit handler that posts JSON
 
-### `npm test`
+### Still incomplete
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- The interactive map view is commented out in `src/App.js`. `leaflet` and `react-leaflet` are listed in `package.json`, but the map is not rendered.
+- Backend API calls use the placeholder endpoint `YOUR_API_URL_HERE`. This repository does not include a backend service.
+- `CrimeReportForm` is not mounted in `App.js`. Starting the app currently shows the heading **Signal - Crime Map in Nigeria**.
+- The project still uses older Create React App 3.x dependencies (`react-scripts` `^3.0.1`).
+- `src/App.test.js` still expects a "learn react" link from the Create React App starter, which is no longer in the UI.
 
-### `npm run build`
+## Roadmap
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Planned milestones:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. **Wire up the interactive map component** so incidents can be displayed on a map.
+2. **Build and connect the backend incident API**, replacing the `YOUR_API_URL_HERE` placeholder.
+3. **Upgrade React and the build tooling** from the current Create React App 3.x setup.
+4. **Add validation and moderation** for submitted crime reports.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Getting Started
 
-### `npm run eject`
+### Prerequisites
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- Node.js
+- npm
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Install dependencies
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+From the project root:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm install
+```
 
-## Learn More
+### Available scripts
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+These scripts match `package.json`.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+#### `npm start`
 
-### Code Splitting
+Runs the app in development mode. Open [http://localhost:3000](http://localhost:3000) to view it in the browser. The page reloads when you make changes.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+#### `npm test`
 
-### Analyzing the Bundle Size
+Launches the test runner in interactive watch mode.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+#### `npm run build`
 
-### Making a Progressive Web App
+Builds the app for production to the `build` folder. The build is minified, and filenames include content hashes.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+#### `npm run eject`
 
-### Advanced Configuration
+Copies Create React App configuration into the project. This is a one-way operation.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Project structure
 
-### Deployment
+```
+public/                 Static assets and the HTML template
+src/App.js              Main application component
+src/CrimeReportForm.js  Crime report form
+src/index.js            React entry point
+package.json            Dependencies and npm scripts
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## License
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This repository does not include a license file.
