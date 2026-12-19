@@ -2,11 +2,11 @@
 
 A crime mapping app for Nigeria.
 
-Signal is a work-in-progress application for reporting and viewing crime incidents. This repository currently holds an early React frontend prototype.
+Signal is an application for reporting and viewing crime incidents. This repository holds the React frontend prototype.
 
-## Project Status: Work in Progress (Early Prototype)
+## Prototype Scope
 
-Signal is an early prototype. The running app is a React scaffold with a heading; mapping, reporting, and backend integration are still unfinished.
+Signal is a frontend prototype. The repository includes a React scaffold and a crime report form component; the map view, report form integration, and backend API are the next milestones listed below.
 
 ### Currently implemented
 
